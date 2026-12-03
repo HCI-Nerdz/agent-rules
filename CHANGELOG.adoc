@@ -1,5 +1,11 @@
 = Changelog
 
+== 2026-12-03
+
+=== Demo theme file
+
+* Point at the HCI Nerdz demo theme stylesheet. The CSS stays in HCI-Nerdz.github.io. This overlay does not paste it.
+
 == 2026-11-20
 
 === Docs template pointer

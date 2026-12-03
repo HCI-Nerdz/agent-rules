@@ -15,3 +15,11 @@ Shared changes: PR `dev-centr/agent-rules`. Org-only: commit here.
 - Clone path: `templates/docs-default.md` inside `dev-centr/agent-rules` (workspace-relative `dev-centr/agent-rules/templates/docs-default.md` when the hive root is the workspace).
 - This org uses the suggested default. Replace the URL to choose a different template. Do not paste the template body here.
 - When you apply this template, or when someone asks what this org's docs rules are, link the template file in chat (workspace-relative markdown link when the canonical clone is in the workspace; otherwise the URL above).
+
+## Demo theme
+
+Live demos use the demo theme and the DEMO band, not the marketing page palette.
+
+Canonical style file: `HCI-Nerdz.github.io` `src/styles/demo-theme.css`.
+
+Apply that file. Do not paste it into this note or into a skill body. Standalone demo repos vendor a copy and refresh it from that file. Do not edit the vendor copy in place. The product window stays inside the band, in the product palette.
