@@ -1,5 +1,11 @@
 = Changelog
 
+== 2026-12-04
+
+=== Demo zone inset
+
+* The overlay points at `../HCI-Nerdz.github.io/src/styles/demo-theme.css` and names the 50px inset. The CSS stays in that file.
+
 == 2026-12-03
 
 === Demo theme file
