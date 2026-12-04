@@ -2,6 +2,10 @@
 
 == 2026-12-04
 
+=== Demo top inset
+
+* The 50px at the top of a demo zone runs from the top boundary to the live surface. The DEMO label sits inside that 50px.
+
 === Demo zone inset
 
 * The overlay points at `../HCI-Nerdz.github.io/src/styles/demo-theme.css` and names the 50px inset. The CSS stays in that file.

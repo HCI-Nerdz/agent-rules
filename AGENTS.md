@@ -22,4 +22,4 @@ Live demos use the demo theme and the DEMO band, not the marketing page palette.
 
 Canonical style file, relative to this overlay: `../HCI-Nerdz.github.io/src/styles/demo-theme.css`.
 
-Apply that file. Do not paste it into this note or into a skill body. Standalone demo repos vendor a copy and refresh it from that file. Do not edit the vendor copy in place. The product window stays inside the band, in the product palette. The band keeps at least 50px above and below the live surface. That space is outside the DEMO label and outside the window frame.
+Apply that file. Do not paste it into this note or into a skill body. Standalone demo repos vendor a copy and refresh it from that file. Do not edit the vendor copy in place. The product window stays inside the band, in the product palette. The band keeps 50px from its top boundary to the live surface. The DEMO label sits inside that 50px and is not added again. Below the surface, the band keeps 50px outside the window frame.
